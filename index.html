@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formular</title>
+</head>
+<body>
+    <h1>Anmeldeformular</h1>
+    <form action="formular.php" method="post">
+    <fieldset>
+        <legend>Anrede</legend>
+        <input type="radio" name="anrede" value="Herr"><label for="herr">Herr</label>
+        <input type="radio" name="anrede" value="Frau"><label for="frau">Frau</label>
+        <input type="radio" name="anrede" value="Divers"><label for="divers">Divers</label>
+    </fieldset>
+    <div>
+    <label for="vorname">Vorname: *</label>
+    <input type="text" id="vorname" name="vorname">
+    </div>
+    <div>
+    <label for="email">E-Mail: *</label>
+    <input type="email" id="email" name="email">
+    </div>
+    <div>
+        <input type="submit">
+        <input type="reset">
+    </div>
+</body>
+</html> 
